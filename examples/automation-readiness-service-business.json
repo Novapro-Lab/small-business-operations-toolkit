@@ -1,0 +1,34 @@
+{
+  "processName": "Custom Service Quote Workflow",
+  "frequency": "weekly",
+  "owner": "Operations Manager",
+  "steps": [
+    "Customer submits intake form",
+    "Sales reviews scope and feasibility",
+    "Operations estimates labor and materials",
+    "Manager approves quote range",
+    "Finance sends quote to customer"
+  ],
+  "exceptions": [
+    "Rush requests within 48 hours",
+    "Pricing below standard minimum",
+    "Custom terms requested by enterprise clients"
+  ],
+  "dataSources": [
+    "Google Sheets intake log",
+    "Email inbox",
+    "QuickBooks customer records"
+  ],
+  "approvalRules": [
+    "Quotes over $5,000 require manager approval",
+    "Non-standard payment terms require finance review"
+  ],
+  "customerImpact": "Delayed quotes reduce win rate for inbound leads.",
+  "revenueImpact": "Average quote value is $2,400 with 30% close rate.",
+  "riskLevel": "medium",
+  "currentPainPoints": [
+    "Duplicate data entry between email and spreadsheet",
+    "No visibility into quote status",
+    "Follow-up timing depends on individual staff habits"
+  ]
+}

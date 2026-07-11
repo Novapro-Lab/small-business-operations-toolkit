@@ -1,0 +1,45 @@
+{
+  "thresholds": {
+    "quote": 24,
+    "reservation": 6,
+    "support": 8,
+    "lead": 48
+  },
+  "records": [
+    {
+      "id": "Q-1042",
+      "customerName": "Brightline Studios",
+      "type": "quote",
+      "lastContactAt": "2026-07-08T09:15:00Z",
+      "status": "open"
+    },
+    {
+      "id": "R-883",
+      "customerName": "Maya Chen",
+      "type": "reservation",
+      "lastContactAt": "2026-07-11T08:00:00Z",
+      "status": "open"
+    },
+    {
+      "id": "S-221",
+      "customerName": "Oak Street Retail",
+      "type": "support",
+      "lastContactAt": "2026-07-09T14:30:00Z",
+      "status": "open"
+    },
+    {
+      "id": "L-552",
+      "customerName": "Northside Clinic",
+      "type": "lead",
+      "lastContactAt": "2026-07-01T11:00:00Z",
+      "status": "stalled"
+    },
+    {
+      "id": "Q-1049",
+      "customerName": "Harbor Logistics",
+      "type": "quote",
+      "lastContactAt": "2026-07-11T11:30:00Z",
+      "status": "open"
+    }
+  ]
+}

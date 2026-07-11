@@ -1,0 +1,11 @@
+{
+  "requestType": "quote",
+  "customerName": "Riverview Property Group",
+  "contactEmail": "ops@riverview-example.com",
+  "contactPhone": "555-0142",
+  "serviceType": "Commercial HVAC maintenance",
+  "scopeSummary": "Quarterly maintenance for two office buildings, 48 units total.",
+  "preferredTimeline": "Start within 30 days",
+  "message": "Please send pricing for a 12-month service agreement.",
+  "urgency": "normal"
+}

@@ -1,0 +1,6 @@
+id,customer_name,type,last_contact_at,status
+Q-1042,Brightline Studios,quote,2026-07-08T09:15:00Z,open
+R-883,Maya Chen,reservation,2026-07-11T08:00:00Z,open
+S-221,Oak Street Retail,support,2026-07-09T14:30:00Z,open
+L-552,Northside Clinic,lead,2026-07-01T11:00:00Z,stalled
+Q-1049,Harbor Logistics,quote,2026-07-11T11:30:00Z,open

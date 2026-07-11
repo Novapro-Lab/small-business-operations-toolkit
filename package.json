@@ -1,0 +1,32 @@
+{
+  "name": "small-business-operations-toolkit",
+  "version": "1.0.0",
+  "description": "Local-first command-line tools that help small businesses evaluate workflows, triage requests, detect missed follow-ups, and prepare for automation decisions.",
+  "license": "MIT",
+  "author": "Novapro Lab LLC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Novapro-Lab/small-business-operations-toolkit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "examples": "node scripts/run-examples.js",
+    "example:readiness": "node tools/automation-readiness-checker/index.js examples/automation-readiness-service-business.json",
+    "example:triage": "node tools/customer-request-triage/index.js examples/customer-request-quote.json",
+    "example:follow-up": "node tools/missed-follow-up-detector/index.js examples/missed-follow-ups.json",
+    "example:leakage": "node tools/revenue-leakage-estimator/index.js examples/revenue-leakage-basic.json",
+    "example:clarity": "node tools/process-clarity-scorecard/index.js examples/process-clarity.json",
+    "example:next-action": "node tools/next-action-generator/index.js examples/next-action-request.json"
+  },
+  "keywords": [
+    "small-business",
+    "operations",
+    "automation",
+    "workflow",
+    "local-first",
+    "cli"
+  ]
+}

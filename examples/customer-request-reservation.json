@@ -1,0 +1,13 @@
+{
+  "requestType": "reservation",
+  "customerName": "Maya Chen",
+  "contactPhone": "555-0198",
+  "contactEmail": "maya.chen@example.com",
+  "date": "2026-07-18",
+  "partySize": 4,
+  "serviceType": "Airport transfer",
+  "pickupLocation": "Metro Airport Terminal B",
+  "dropoffLocation": "Harbor District Hotel",
+  "message": "Flight arrives at 3:40 PM. Two checked bags.",
+  "urgency": "medium"
+}

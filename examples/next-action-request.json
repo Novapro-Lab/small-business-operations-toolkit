@@ -1,0 +1,11 @@
+{
+  "id": "Q-1042",
+  "type": "quote",
+  "status": "open",
+  "customerName": "Brightline Studios",
+  "contactEmail": "hello@brightline-example.com",
+  "urgency": "medium",
+  "amount": 6200,
+  "requiresApproval": false,
+  "missingFields": []
+}

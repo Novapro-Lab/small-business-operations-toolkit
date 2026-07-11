@@ -1,0 +1,36 @@
+{
+  "processName": "Home Services Job Intake",
+  "owner": "Dispatch Lead",
+  "trigger": "Customer calls or submits web form",
+  "steps": [
+    "Capture customer contact and service address",
+    "Identify service category and urgency",
+    "Check technician availability",
+    "Confirm appointment window with customer",
+    "Create job ticket for field team"
+  ],
+  "handoffs": [
+    "Intake coordinator to dispatch",
+    "Dispatch to assigned technician"
+  ],
+  "dataNeeded": [
+    "Customer name",
+    "Phone number",
+    "Service address",
+    "Issue description",
+    "Preferred time window"
+  ],
+  "systemsUsed": [
+    "Shared inbox",
+    "Dispatch spreadsheet",
+    "SMS reminders"
+  ],
+  "approvalRules": [
+    "Same-day emergency jobs require dispatch lead approval"
+  ],
+  "exceptions": [
+    "After-hours emergency calls",
+    "Jobs requiring specialized equipment"
+  ],
+  "definitionOfDone": "Customer receives confirmed appointment and technician assignment."
+}

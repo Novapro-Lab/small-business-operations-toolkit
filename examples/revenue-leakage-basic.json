@@ -1,0 +1,36 @@
+{
+  "assumptions": {
+    "averageDealValue": 2400,
+    "conversionRate": 0.25
+  },
+  "manualLeakageEstimate": 500,
+  "thresholds": {
+    "quote": 24,
+    "lead": 48,
+    "support": 8
+  },
+  "records": [
+    {
+      "id": "Q-1042",
+      "customerName": "Brightline Studios",
+      "type": "quote",
+      "lastContactAt": "2026-07-08T09:15:00Z",
+      "status": "open"
+    },
+    {
+      "id": "L-552",
+      "customerName": "Northside Clinic",
+      "type": "lead",
+      "lastContactAt": "2026-07-01T11:00:00Z",
+      "status": "stalled"
+    },
+    {
+      "id": "S-221",
+      "customerName": "Oak Street Retail",
+      "contactEmail": "",
+      "type": "support",
+      "lastContactAt": "2026-07-09T14:30:00Z",
+      "status": "delayed"
+    }
+  ]
+}
